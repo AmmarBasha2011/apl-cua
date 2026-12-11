@@ -1,0 +1,20 @@
+{
+  "name": "cua",
+  "package": "cua",
+  "version": "1.0.0",
+  "title": "مكتبة cua للغة APL",
+  "description": "مكتبة cua للغة APL. كلمات عربية للغة APL تلف حزمة cua.",
+  "entry": "cua_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cua"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cua"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cua"
+}
